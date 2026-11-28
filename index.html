@@ -170,7 +170,7 @@
         <button class="btn btn-primary" style="width:100%" type="submit">Submit enquiry →</button>
         <p class="smallprint">Preview build: this form currently validates in your browser only. It does not transmit or save personal information. A secure submission service must be connected before accepting real applications.</p>
       </form>
-      <div class="success-panel" id="successPanel"><div class="success-mark">✓</div><h3>Form preview completed</h3><p>Your details passed the browser-side validation. This is a demonstration only; no application has been sent to a grant provider.</p><div class="ref-code" id="refCode"></div><button class="btn btn-primary" id="finishForm">Close</button></div>
+      <div class="success-panel" id="successPanel"><div class="success-mark" aria-label="Completed successfully">✓</div><h3>Done! Application completed.</h3><p>Your application form has been completed successfully. Thank you for taking the time to apply.</p><p class="smallprint">This is currently a frontend-only demonstration. Your details are not stored or sent to a grant provider.</p><button class="btn btn-primary" id="finishForm">Finish</button></div>
     </div>
   </div>
 
@@ -213,8 +213,7 @@
       if(!form.reportValidity()) return;
       const purpose=$("purpose").value.trim();
       if(purpose.length<20){error.textContent="Please provide at least 20 characters describing your intended use of funding.";error.style.display="block";return;}
-      const ref="T50K-"+new Date().getFullYear()+"-"+Math.random().toString(36).slice(2,8).toUpperCase();
-      $("refCode").textContent=ref; form.style.display="none"; $("successPanel").style.display="block";
+      form.style.display="none"; $("successPanel").style.display="block";
     });
     $("menuBtn").addEventListener("click",()=>{const n=$("navlinks");const open=n.classList.toggle("open");$("menuBtn").setAttribute("aria-expanded",String(open));});
     $("navlinks").querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{$("navlinks").classList.remove("open");$("menuBtn").setAttribute("aria-expanded","false");}));
