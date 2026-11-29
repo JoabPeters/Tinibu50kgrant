@@ -217,7 +217,8 @@
     function openForm(){ sponsor.classList.remove("show"); formModal.classList.add("show"); $("fullName").focus(); }
     function closeSponsor(){ sponsor.classList.remove("show"); document.body.style.overflow=""; }
     function closeForm(){ formModal.classList.remove("show"); document.body.style.overflow=""; }
-    $("applyHero").addEventListener("click",openSponsor); $("applyFeatured").addEventListener("click",openSponsor);
+    // Homepage CTA opens the clearly labelled sponsor/ad panel; featured CTA opens the enquiry form directly.
+    $("applyHero").addEventListener("click",openSponsor); $("applyFeatured").addEventListener("click",()=>{ if(Date.now() >= DEADLINE){ alert("The featured application window has closed."); return; } openForm(); });
     $("continueToForm").addEventListener("click",openForm); $("closeSponsor").addEventListener("click",closeSponsor);
     $("closeForm").addEventListener("click",closeForm); $("finishForm").addEventListener("click",closeForm);
     [sponsor,formModal,policy].forEach(m=>m.addEventListener("click",e=>{if(e.target===m){m.classList.remove("show");document.body.style.overflow="";}}));
