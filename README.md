@@ -1,38 +1,37 @@
-# Tinibu50kgrant
+# VELVET — Creator Platform Concept
 
-A responsive, static-first grant discovery website.
+This branch contains a **presentation-only, non-explicit concept demo** for a prospective client.
 
-## Current build
-- Premium navy, gold and white visual identity
-- Responsive homepage and mobile navigation
-- Featured opportunity countdown (29-day window configured from the initial build date)
-- Opportunity categories and featured listing section
-- Clearly labelled advertising placement placeholders
-- Optional sponsor interstitial with a direct continue action (no forced ad views or clicks)
-- Application enquiry popup with browser-side validation and demo reference number
-- FAQ, privacy-notice and terms-of-use preview panels
-- SEO metadata and favicon
+## Included in this demo
+- Responsive premium-style landing page and creator discovery layout
+- Fictional sample creator profiles and editorial media placeholders
+- Creator Studio front-end with local image/video preview
+- Local publishing queue demonstration with scheduled date/time fields
+- Moderation and trust-operations dashboard with fictional sample records
+- Product-safety sections covering age assurance, identity, consent, reporting, privacy and rights
+- Clear notice that account registration, paid memberships and payment processing are on hold
 
-## Important before launch
-This is currently a front-end preview. The application form does **not** transmit or store applicant data. Connect a secure backend (for example Firebase) and configure email notifications, abuse protection, retention and privacy controls before accepting real applications.
+## Intentionally not enabled
+- Creator/member registration or login
+- Subscriptions, checkout, payouts or payment processing
+- Real media uploads, server storage or public media delivery
+- Automatic publishing or scheduled server jobs
+- Actual age/identity verification
+- Real moderation, reporting, takedown or consent-document workflows
 
-Tinibu50kgrant is configured as a grant listing/discovery platform. Do not publish a grant as genuine, open or verified until the actual awarding organization, funding amount, eligibility rules, official application URL and closing date have been confirmed. The featured listing is intentionally labelled as pending confirmation.
+The local media preview and queue run only in the visitor's browser. Selected files are not transmitted or stored. Queue entries disappear when the page is refreshed.
 
-The countdown is configured to end at **2026-12-27 19:07 WAT** (29 days after the initial build timestamp). Update the `DEADLINE` constant in `index.html` to match the grant provider's official deadline before launch.
+## Before production
+1. Obtain a written client brief, budget, ownership and jurisdiction details.
+2. Get qualified legal review for the operator, hosting jurisdiction, target markets and content model.
+3. Confirm in writing that the chosen host, CDN/storage, payment provider and any other vendors permit the intended business and content.
+4. Implement independent age/identity assurance, performer consent and rights verification, robust moderation, reporting, takedown and privacy/security controls.
+5. Build secure server-side accounts, media processing/storage, access control and scheduled publishing only after the above are approved.
+6. Test security, privacy, content controls and operational response before launch.
 
-## Run locally
-Open `index.html` in a modern browser.
+**Do not use this demo to collect personal data or accept real content.** All names, profiles and moderation records are fictional. The age prompt is illustrative and is not age verification.
 
-## Publish with GitHub Pages
-1. Open the repository Settings.
-2. Select **Pages** under **Code and automation**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select branch `main` and folder `/(root)`, then Save.
-5. GitHub Pages will publish the root `index.html`. See the [GitHub Pages guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+## Branch
+`adult-platform-demo`
 
-## Next integration
-- Secure Firebase-backed application submission
-- Admin-free email notification workflow
-- Real opportunity records and official-source verification
-- Consent-aware analytics and approved ad network tags
-- Full privacy policy, terms and contact details
+The original grant website remains on `main` and is not changed by this concept branch.
